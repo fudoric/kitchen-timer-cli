@@ -9,3 +9,4 @@ Comandos simples: inicia timer con duración y etiqueta, lista todos los timers 
 Casos de uso incluyen timing de pasta mientras hierves salsa, gestión de múltiples platos en preparación de cena, timing de fermentación para pan, y cualquier escenario de cocina con múltiples elementos con timing.
 
 Ligero, sin dependencias pesadas, funciona en cualquier terminal Unix. Perfecto para chefs que viven en la línea de comandos y prefieren herramientas de terminal sobre aplicaciones gráficas.
+# v2
